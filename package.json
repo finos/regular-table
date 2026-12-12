@@ -15,7 +15,25 @@
     "browser": "dist/esm/regular-table.js",
     "unpkg": "dist/esm/regular-table.js",
     "jsdelivr": "dist/esm/regular-table.js",
-    "types": "dist/esm/regular-table.d.ts",
+    "types": "dist/esm/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/esm/index.d.ts",
+            "default": "./dist/esm/regular-table.js"
+        },
+        "./components": {
+            "types": "./dist/esm/components.d.ts",
+            "default": "./dist/esm/components.js"
+        },
+        "./dist/*": "./dist/*",
+        "./src/*": "./src/*",
+        "./package.json": "./package.json"
+    },
+    "sideEffects": [
+        "./dist/esm/regular-table.js",
+        "./src/ts/index.ts",
+        "**/*.css"
+    ],
     "files": [
         "dist/**/*",
         "src/**/*"

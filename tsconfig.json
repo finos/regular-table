@@ -13,5 +13,5 @@
         "outDir": "dist/esm",
         "rootDir": "src/ts"
     },
-    "include": ["src/ts/regular-table.ts"]
+    "include": ["src/ts/index.ts", "src/ts/components.ts"]
 }
