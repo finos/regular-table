@@ -379,10 +379,6 @@ export class RegularTableElement extends RegularViewEventModel {
     }
 }
 
-if (document.createElement("regular-table").constructor === HTMLElement) {
-    window.customElements.define("regular-table", RegularTableElement);
-}
-
 // Custom Elements extensions
 declare global {
     namespace JSX {

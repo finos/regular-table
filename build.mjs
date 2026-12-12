@@ -17,13 +17,17 @@ import { execSync } from "node:child_process";
 
 const BUILD = [
     {
-        entryPoints: ["src/ts/regular-table.ts"],
+        entryPoints: [
+            { in: "src/ts/index.ts", out: "regular-table" },
+            { in: "src/ts/components.ts", out: "components" },
+        ],
         format: "esm",
+        splitting: true,
         loader: {
             ".css": "text",
             ".html": "text",
         },
-        outfile: "dist/esm/regular-table.js",
+        outdir: "dist/esm",
         target: ["ESNext"],
         bundle: true,
         minify: !process.env.PSP_DEBUG,
@@ -34,7 +38,7 @@ const BUILD = [
         sourcemap: true,
         metafile: true,
         entryNames: "[name]",
-        chunkNames: "[name]",
+        chunkNames: "[name]-[hash]",
         assetNames: "[name]",
     },
 ];
