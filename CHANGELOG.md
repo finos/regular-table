@@ -1,8 +1,21 @@
 # Changelog
 
-## [v0.9.2](https://github.com/finos/regular-table/tree/HEAD)
+## [v0.10.0](https://github.com/finos/regular-table/tree/HEAD)
 
-[Full Changelog](https://github.com/finos/regular-table/compare/v0.9.1...HEAD)
+[Full Changelog](https://github.com/finos/regular-table/compare/v0.9.2...HEAD)
+
+**Implemented enhancements:**
+
+- Add Scoped Registry support [\#318](https://github.com/finos/regular-table/pull/318) ([texodus](https://github.com/texodus))
+
+**Merged pull requests:**
+
+- docs: add SECURITY.md with FINOS disclosure policy and CRA escalation [\#317](https://github.com/finos/regular-table/pull/317) ([TheJuanAndOnly99](https://github.com/TheJuanAndOnly99))
+- Bump ws from 7.5.9 to 7.5.14 in /docs [\#312](https://github.com/finos/regular-table/pull/312) ([dependabot[bot]](https://github.com/apps/dependabot))
+
+## [v0.9.2](https://github.com/finos/regular-table/tree/v0.9.2) (2026-10-10)
+
+[Full Changelog](https://github.com/finos/regular-table/compare/v0.9.1...v0.9.2)
 
 **Fixed bugs:**
 
@@ -554,7 +567,6 @@
 
 - `RegularTableElement.scrollTo` shadows base `HTMLElement.scrollTo` method [\#54](https://github.com/finos/regular-table/issues/54)
 - Problems when increasing column size by dragging [\#37](https://github.com/finos/regular-table/issues/37)
-- regular-table doesn't update on scroll in firefox [\#26](https://github.com/finos/regular-table/issues/26)
 
 **Closed issues:**
 
